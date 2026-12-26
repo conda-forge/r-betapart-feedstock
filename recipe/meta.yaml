@@ -3,7 +3,7 @@
 
 package:
   name: r-betapart
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b0c7ddc93d5b4be46d932f77affebbd65fe9916c0a324fd8da6b02fd10b97ecf
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
